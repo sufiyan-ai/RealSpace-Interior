@@ -170,7 +170,7 @@ export function ContactForm() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
                         <label htmlFor="msg-name" className={labelClass}>Full Name</label>
-                        <input type="text" id="msg-name" className={inputClass} placeholder="Ayesha Khan" defaultValue="Vinayak Patil" />
+                        <input type="text" id="msg-name" className={inputClass} placeholder="Vinayak Patil" />
                       </div>
                       <div>
                         <label htmlFor="msg-email" className={labelClass}>Email Address</label>
@@ -215,7 +215,7 @@ export function ContactForm() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
                         <label htmlFor="cb-name" className={labelClass}>Full Name</label>
-                        <input type="text" id="cb-name" className={inputClass} placeholder="Rajesh Mehta" defaultValue="Vinayak Patil" />
+                        <input type="text" id="cb-name" className={inputClass} placeholder="Vinayak Patil" />
                       </div>
                       <div>
                         <label htmlFor="cb-phone" className={labelClass}>Phone / WhatsApp</label>
